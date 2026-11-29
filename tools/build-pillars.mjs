@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+ "amazing-thailand-marathon-bangkok-2026-risultati": ["RUN", "ANALISI"],
  "pheidippides-run-2026-ferraro-terza-assoluta-pinto": ["RUN", "ANALISI"],
  "elite-avanti-rivo-zwift-cambiata-wifi-sensor-relay": ["RIDE", "ANALISI"],
  "manchester-road-race-2026-risultati-atkin-van-es": ["RUN", "ANALISI"],
