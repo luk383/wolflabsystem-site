@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+ "ironman-valdivia-2026-primo-ironman-cile-70-3": ["HYBRID", "ANALISI"],
  "coppa-del-mondo-ciclocross-tabor-2026-casasola-nys": ["RIDE", "ANALISI"],
  "torino-firenze-marathon-2026-risultati": ["RUN", "ANALISI"],
  "amazing-thailand-marathon-bangkok-2026-risultati": ["RUN", "ANALISI"],
