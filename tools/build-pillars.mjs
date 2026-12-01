@@ -21,6 +21,7 @@ const TAGS = {
  "coppa-del-mondo-ciclocross-tabor-2026-casasola-nys": ["RIDE", "ANALISI"],
  "suunto-run-2-recensione-mappe-offline-cardio": ["RUN", "ANALISI"],
  "adidas-adizero-evo-sl-2-prezzo-peso-cosa-dichiara": ["RUN", "ANALISI"],
+ "amazfit-liveshare-condivisione-live-cosa-si-sa": ["RUN", "ANALISI"],
  "torino-firenze-marathon-2026-risultati": ["RUN", "ANALISI"],
  "amazing-thailand-marathon-bangkok-2026-risultati": ["RUN", "ANALISI"],
  "pheidippides-run-2026-ferraro-terza-assoluta-pinto": ["RUN", "ANALISI"],
