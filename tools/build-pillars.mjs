@@ -22,6 +22,7 @@ const TAGS = {
  "suunto-run-2-recensione-mappe-offline-cardio": ["RUN", "ANALISI"],
  "adidas-adizero-evo-sl-2-prezzo-peso-cosa-dichiara": ["RUN", "ANALISI"],
  "amazfit-liveshare-condivisione-live-cosa-si-sa": ["RUN", "ANALISI"],
+ "brooks-glycerin-max-3-adidas-evo-sl-2-schede-confronto": ["RUN", "ANALISI"],
  "world-athletics-awards-2026-dos-santos-russell-sawe": ["RUN", "ANALISI"],
  "garmin-aggiornamento-q4-2026-cani-mappe-edge-cosa-arriva": ["RUN", "ANALISI"],
  "torino-firenze-marathon-2026-risultati": ["RUN", "ANALISI"],
