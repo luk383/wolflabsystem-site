@@ -24,6 +24,7 @@ const TAGS = {
  "amazfit-liveshare-condivisione-live-cosa-si-sa": ["RUN", "ANALISI"],
  "brooks-glycerin-max-3-adidas-evo-sl-2-schede-confronto": ["RUN", "ANALISI"],
  "goteborgsvarvet-2026-studio-1046-partecipanti-chi-corre-la-mezza": ["RUN", "ANALISI"],
+ "maratona-dles-dolomites-2027-sorteggiati-pagamento-10-dicembre": ["RIDE", "GUIDA"],
  "world-athletics-awards-2026-dos-santos-russell-sawe": ["RUN", "ANALISI"],
  "garmin-aggiornamento-q4-2026-cani-mappe-edge-cosa-arriva": ["RUN", "ANALISI"],
  "torino-firenze-marathon-2026-risultati": ["RUN", "ANALISI"],
