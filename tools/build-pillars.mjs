@@ -26,6 +26,7 @@ const TAGS = {
  "goteborgsvarvet-2026-studio-1046-partecipanti-chi-corre-la-mezza": ["RUN", "ANALISI"],
  "elba-marathon-2027-9-maggio-quote-orari-regolamento-sito-ufficiale": ["RUN", "GUIDA"],
  "maratona-dles-dolomites-2027-sorteggiati-pagamento-10-dicembre": ["RIDE", "GUIDA"],
+ "salomon-slab-slr-max-scheda-dichiarata-prezzo-listino": ["RUN", "ANALISI"],
  "world-athletics-awards-2026-dos-santos-russell-sawe": ["RUN", "ANALISI"],
  "garmin-aggiornamento-q4-2026-cani-mappe-edge-cosa-arriva": ["RUN", "ANALISI"],
  "torino-firenze-marathon-2026-risultati": ["RUN", "ANALISI"],
