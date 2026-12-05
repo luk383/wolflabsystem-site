@@ -29,6 +29,7 @@ const TAGS = {
  "salomon-slab-slr-max-scheda-dichiarata-prezzo-listino": ["RUN", "ANALISI"],
  "strava-year-in-sport-2026-forza-recupero-caldo-dati-dichiarati": ["HYBRID", "ANALISI"],
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
+ "etna-supermaratona-2027-12-giugno-iscrizioni-7-dicembre-off-road-14-5-o-18-km": ["RUN", "GUIDA"],
  "shanghai-marathon-2026-chi-corre-domenica-6-dicembre-anteprima-world-athletics": ["RUN", "ANALISI"],
  "tour-de-france-2028-grand-depart-reims-prime-quattro-tappe-gravel": ["RIDE", "ANALISI"],
  "world-athletics-awards-2026-dos-santos-russell-sawe": ["RUN", "ANALISI"],
