@@ -30,6 +30,8 @@ const TAGS = {
  "strava-year-in-sport-2026-forza-recupero-caldo-dati-dichiarati": ["HYBRID", "ANALISI"],
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-risultati-ngetich-debutta-deriba-vince-sotto-la-pioggia": ["RUN", "ANALISI"],
+ "maratona-di-valencia-2026-italiani-ouhda-2-07-26-selvarolo-2-08-48-fidal": ["RUN", "ANALISI"],
+ "mondiali-vasca-corta-pechino-2026-bilancio-italia-1-oro-3-argenti-6-bronzi-secondo-fin": ["SWIM", "ANALISI"],
  "shanghai-marathon-2026-risultati-cheptegei-vince-in-2-07-00-con-caldo-e-umidita": ["RUN", "ANALISI"],
  "etna-supermaratona-2027-12-giugno-iscrizioni-7-dicembre-off-road-14-5-o-18-km": ["RUN", "GUIDA"],
  "shanghai-marathon-2026-chi-corre-domenica-6-dicembre-anteprima-world-athletics": ["RUN", "ANALISI"],
