@@ -30,6 +30,7 @@ const TAGS = {
  "strava-year-in-sport-2026-forza-recupero-caldo-dati-dichiarati": ["HYBRID", "ANALISI"],
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-risultati-ngetich-debutta-deriba-vince-sotto-la-pioggia": ["RUN", "ANALISI"],
+ "mondiali-vasca-corta-pechino-2026-32-record-del-mondo-ultima-giornata-secondo-world-aquatics": ["SWIM", "ANALISI"],
  "maratona-di-valencia-2026-record-nazionali-santos-batte-mota-schlumpf-svizzera-secondo-european-athletics": ["RUN", "ANALISI"],
  "xtep-2000km-gen-6-scarpe-senza-piastra-dati-dichiarati-dal-produttore": ["RUN", "ANALISI"],
  "maratona-di-latina-25-edizione-lazzaroni-ungania-vincono-42-km-secondo-fidal": ["RUN", "ANALISI"],
