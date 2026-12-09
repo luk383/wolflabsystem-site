@@ -30,6 +30,7 @@ const TAGS = {
  "strava-year-in-sport-2026-forza-recupero-caldo-dati-dichiarati": ["HYBRID", "ANALISI"],
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-risultati-ngetich-debutta-deriba-vince-sotto-la-pioggia": ["RUN", "ANALISI"],
+ "world-cup-dubai-2026-guerrero-vince-di-3-secondi-su-denizot-secondo-world-triathlon-e-arab-news": ["HYBRID", "ANALISI"],
  "california-international-marathon-2026-parker-record-percorso-iverson-vince-esordio-secondo-running-usa": ["RUN", "ANALISI"],
  "ironman-western-australia-2026-geens-hollioake-vincono-busselton-secondo-triathlons-tri247": ["HYBRID", "ANALISI"],
  "mondiali-vasca-corta-pechino-2026-32-record-del-mondo-ultima-giornata-secondo-world-aquatics": ["SWIM", "ANALISI"],
