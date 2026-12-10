@@ -30,6 +30,7 @@ const TAGS = {
  "strava-year-in-sport-2026-forza-recupero-caldo-dati-dichiarati": ["HYBRID", "ANALISI"],
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-risultati-ngetich-debutta-deriba-vince-sotto-la-pioggia": ["RUN", "ANALISI"],
+ "t100-qatar-2026-finale-mondiale-taylor-brown-derron-wilde-lusail-secondo-i-comunicati-t100": ["HYBRID", "ANALISI"],
  "world-indoor-tour-2027-broeders-bol-lyles-annunciati-a-boston-calendario-gold-secondo-world-athletics": ["RUN", "ANALISI"],
  "europei-cross-belgrado-2026-battocletti-cerca-il-tris-kwizera-esordisce-con-la-spagna-secondo-european-athletics": ["RUN", "ANALISI"],
  "world-athletics-ratifica-record-staffetta-mista-giamaica-39-62-italia-u20-41-21-secondo-world-athletics": ["RUN", "ANALISI"],
