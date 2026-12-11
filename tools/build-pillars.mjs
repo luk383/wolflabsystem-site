@@ -31,6 +31,7 @@ const TAGS = {
  "valencia-maratona-2026-previsione-meteo-domenica-6-dicembre-aemet-stampa": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-risultati-ngetich-debutta-deriba-vince-sotto-la-pioggia": ["RUN", "ANALISI"],
  "da-garmin-a-suunto-importare-storico-allenamenti-fit-portale-secondo-test-dc-rainmaker": ["RUN", "GUIDA"],
+  "maratona-reggio-emilia-13-dicembre-2026-ritiro-pettorali-orari-percorso-secondo-regolamento": ["RUN", "GUIDA"],
  "madrid-2027-indoor-tour-gold-werro-tentoglou-primi-confermati-4-febbraio-secondo-world-athletics": ["RUN", "ANALISI"],
  "superhalfs-europa-2027-sei-mezze-maratone-calendario-completo-con-napoli-apripista-secondo-superhalfs": ["RUN", "GUIDA"],
  "t100-qatar-2026-finale-mondiale-taylor-brown-derron-wilde-lusail-secondo-i-comunicati-t100": ["HYBRID", "ANALISI"],
