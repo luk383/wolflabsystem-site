@@ -30,7 +30,8 @@ for (const f of walk(root)) {
   if (/<aside class="art-side">/.test(h) && !/class="wolf-side"/.test(h)) {
     const en2 = l === 'en';
     const tm = (h.match(/<time[^>]*>([^<]*)<\/time>/) || [])[1];
-    const mins = (h.match(/(\d+)\s*min/) || [])[1];
+    const meta = (h.match(/<div class="article-meta">([\s\S]*?)<\/div>/) || [])[1] || h;
+    const mins = (meta.match(/<span>\s*(\d+)\s*min\b/) || meta.match(/(\d+)\s*min/) || [])[1];
     const srcBlock = (h.match(/class="sources">([\s\S]*?)<\/(?:ol|ul)>/) || [])[1] || '';
     const nSrc = (srcBlock.match(/<li/g) || []).length;
     const ev = (h.match(/<[a-z]+ class="evidence[^"]*"[^>]*>([\s\S]*?)<\/[a-z]+>/) || [])[1];
