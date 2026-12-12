@@ -45,6 +45,7 @@ const TAGS = {
  "mondiali-vasca-corta-pechino-2026-32-record-del-mondo-ultima-giornata-secondo-world-aquatics": ["SWIM", "ANALISI"],
  "maratona-di-valencia-2026-record-nazionali-santos-batte-mota-schlumpf-svizzera-secondo-european-athletics": ["RUN", "ANALISI"],
  "xtep-2000km-gen-6-scarpe-senza-piastra-dati-dichiarati-dal-produttore": ["RUN", "ANALISI"],
+ "kiprun-kipnext-connect-cosa-misura-davvero-il-sensore-sollo-secondo-il-dossier-decathlon": ["RUN", "ANALISI"],
  "maratona-di-latina-25-edizione-lazzaroni-ungania-vincono-42-km-secondo-fidal": ["RUN", "ANALISI"],
  "maratona-fukuoka-2026-annullata-per-maltempo-comunicati-organizzatori": ["RUN", "ANALISI"],
  "maratona-di-valencia-2026-italiani-ouhda-2-07-26-selvarolo-2-08-48-fidal": ["RUN", "ANALISI"],
