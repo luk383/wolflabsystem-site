@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+ "coppa-del-mondo-ciclocross-glasgow-2026-casasola-vanthourenhout": ["RIDE", "ANALISI"],
  "best-bike-split-rullo-simulazione-erg": ["RIDE", "GUIDA"],
  "europei-cross-belgrado-2026-battocletti-terzo-titolo": ["RUN", "ANALISI"],
  "maratona-reggio-emilia-2026-risultati-lolkurraru-mukandanga": ["RUN", "ANALISI"],
