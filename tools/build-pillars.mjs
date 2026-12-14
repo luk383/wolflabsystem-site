@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+ "best-bike-split-rullo-simulazione-erg": ["RIDE", "GUIDA"],
  "europei-cross-belgrado-2026-battocletti-terzo-titolo": ["RUN", "ANALISI"],
  "maratona-reggio-emilia-2026-risultati-lolkurraru-mukandanga": ["RUN", "ANALISI"],
  "ironman-valdivia-2026-primo-ironman-cile-70-3": ["HYBRID", "ANALISI"],
