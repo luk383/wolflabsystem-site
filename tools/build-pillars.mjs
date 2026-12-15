@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+ "marathon-project-2026-izewski-record-rogers": ["RUN", "ANALISI"],
  "maratona-honolulu-2026-limo-ramakongoana": ["RUN", "ANALISI"],
  "coppa-del-mondo-ciclocross-glasgow-2026-casasola-vanthourenhout": ["RIDE", "ANALISI"],
  "best-bike-split-rullo-simulazione-erg": ["RIDE", "GUIDA"],
