@@ -19,6 +19,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 const TAGS = {
  "marathon-project-2026-izewski-record-rogers": ["RUN", "ANALISI"],
  "bbc-world-sport-star-2026-pogacar": ["RIDE", "ANALISI"],
+ "maratona-abu-dhabi-2026-regasa-bis-chekole-tripletta": ["RUN", "ANALISI"],
  "maratona-honolulu-2026-limo-ramakongoana": ["RUN", "ANALISI"],
  "coppa-del-mondo-ciclocross-glasgow-2026-casasola-vanthourenhout": ["RIDE", "ANALISI"],
  "best-bike-split-rullo-simulazione-erg": ["RIDE", "GUIDA"],
