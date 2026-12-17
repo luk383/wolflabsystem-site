@@ -16,6 +16,7 @@ const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json
 const TAGS = {
   'coros-dura-aggiornamento-dicembre-2026': ['RIDE', 'GUIDE'],
   'utmb-2027-tds-courmayeur-iscrizioni': ['RUN', 'GUIDE'],
+  'strava-chat-allenamento-sonno-recupero-beta': ['CROSS', 'GUIDE'],
   'maratona-valencia-2027-sorteggio-pettorali': ['RUN', 'GUIDE'],
  "cinque-mulini-2026-amebaw-amanuel-arnoldo": ["RUN", "ANALYSIS"],
  "bbc-world-sport-star-2026-pogacar": ["RIDE", "ANALYSIS"],
