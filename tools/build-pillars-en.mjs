@@ -15,6 +15,7 @@ const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.jso
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
   'coros-dura-aggiornamento-dicembre-2026': ['RIDE', 'GUIDE'],
+  'utmb-2027-tds-courmayeur-iscrizioni': ['RUN', 'GUIDE'],
   'maratona-valencia-2027-sorteggio-pettorali': ['RUN', 'GUIDE'],
  "cinque-mulini-2026-amebaw-amanuel-arnoldo": ["RUN", "ANALYSIS"],
  "bbc-world-sport-star-2026-pogacar": ["RIDE", "ANALYSIS"],

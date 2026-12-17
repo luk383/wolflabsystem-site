@@ -18,6 +18,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
   'coros-dura-aggiornamento-dicembre-2026': ['RIDE', 'GUIDA'],
+  'utmb-2027-tds-courmayeur-iscrizioni': ['RUN', 'GUIDA'],
   'maratona-valencia-2027-sorteggio-pettorali': ['RUN', 'GUIDA'],
  "marathon-project-2026-izewski-record-rogers": ["RUN", "ANALISI"],
  "bbc-world-sport-star-2026-pogacar": ["RIDE", "ANALISI"],
