@@ -18,6 +18,7 @@ const TAGS = {
   'utmb-2027-tds-courmayeur-iscrizioni': ['RUN', 'GUIDE'],
   'strava-chat-allenamento-sonno-recupero-beta': ['CROSS', 'GUIDE'],
   'bahrain-victorious-favero-assioma-pro-rs-2': ['RIDE', 'ANALYSIS'],
+  'isl-all-star-londra-19-dicembre-2026': ['SWIM', 'ANALYSIS'],
   'maratona-valencia-2027-sorteggio-pettorali': ['RUN', 'GUIDE'],
  "cinque-mulini-2026-amebaw-amanuel-arnoldo": ["RUN", "ANALYSIS"],
  "bbc-world-sport-star-2026-pogacar": ["RIDE", "ANALYSIS"],
