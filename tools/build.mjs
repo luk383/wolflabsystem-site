@@ -82,7 +82,7 @@ function loadArticles() {
     const body = raw.replace(/<!--meta[\s\S]*?-->\s*/, "");
     out[m[1]].push({ ...meta, lang: m[1], body });
   }
-  for (const lang of ["it", "en"]) out[lang].sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  for (const lang of ["it", "en"]) out[lang].sort((a, b) => b.date.localeCompare(a.date) || (b.edition ?? 0) - (a.edition ?? 0) || a.id.localeCompare(b.id));
   return out;
 }
 
