@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'maratona-roma-2027-sold-out-lista-attesa': ['RUN', 'GUIDA'],
   'volume-o-intensita-talsnes-2026': ['TRASVERSALE', 'METODO'],
   'corsa-della-bora-2027-logistica': ['RUN', 'GUIDA'],
   'coros-dura-aggiornamento-dicembre-2026': ['RIDE', 'GUIDA'],
