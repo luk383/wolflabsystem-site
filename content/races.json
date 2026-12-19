@@ -376,9 +376,10 @@
         "en": "€129 from 16/09/2026 until close (€99 until 31/05, €109 until 31/07, €119 until 15/09; online service fee excluded)"
       },
       "status": {
-        "it": "Iscrizioni aperte fino al 7 marzo 2027 (salvo esaurimento); nel 2026 esaurita quattro mesi prima",
-        "en": "Entries open until 7 March 2027 (unless sold out); in 2026 it sold out four months early"
+        "it": "42,195 km sold out: iscrizioni ordinarie chiuse a 50.000 iscritti. Il portale ufficiale rimanda alla lista d'attesa su ENDU, con accesso richiesto.",
+        "en": "42.195 km sold out: standard registration closed at 50,000 entries. The official portal links to the ENDU waiting list and requires sign-in."
       },
+      "statusSource": "https://www.fidal.it/content/Roma-maratona-da-record-con-50mila-iscritti/188149",
       "start": {
         "it": "Partenza alle 8:30 circa",
         "en": "Start at about 8:30 am"

@@ -443,7 +443,7 @@ ${side}
   ${factTable([
     [it ? "Distanza" : "Distance", esc(raceDistance(r, lang))],
     [it ? "Quota" : "Fee", esc(r.fee[lang])],
-    [it ? "Iscrizioni" : "Entry", esc(r.status[lang])],
+    [it ? "Iscrizioni" : "Entry", `${esc(r.status[lang])}${r.statusSource ? ` <a href="${esc(r.statusSource)}" rel="noopener">${it ? "Fonte sullo stato" : "Registration update source"}</a>` : ""}`],
     [it ? "Dettagli" : "Details", r.start ? esc(r.start[lang]) : ""],
     [it ? "Tempo massimo" : "Time limit", r.limit ? esc(r.limit[lang]) : ""],
     [it ? "Percorso" : "Course", r.course ? `${esc(r.course[lang])} <a href="${r.courseSource}" rel="noopener">${it ? "Fonte ufficiale" : "Official source"}</a>` : (it ? "Dato non ancora verificato: dislivello, difficoltà e temperatura non sono ancora pubblicati qui." : "Not yet verified: elevation, difficulty and temperature are not published here yet.")],
