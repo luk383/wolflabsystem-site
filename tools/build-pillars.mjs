@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'volume-o-intensita-talsnes-2026': ['TRASVERSALE', 'METODO'],
   'corsa-della-bora-2027-logistica': ['RUN', 'GUIDA'],
   'coros-dura-aggiornamento-dicembre-2026': ['RIDE', 'GUIDA'],
   'utmb-2027-tds-courmayeur-iscrizioni': ['RUN', 'GUIDA'],
