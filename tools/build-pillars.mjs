@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'ciclocross-koksijde-2026-casasola': ['RIDE', 'ANALISI'],
   'isl-all-star-londra-2026-risultati-ceccon': ['SWIM', 'ANALISI'],
   'coppa-mondo-ciclocross-anversa-2026-casasola': ['RIDE', 'ANALISI'],
   'aeropace-mibro-gps-mappe-offline': ['RUN', 'ANALISI'],
