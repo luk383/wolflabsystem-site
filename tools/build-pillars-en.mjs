@@ -14,6 +14,7 @@ const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' }
 const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'bike' && r.listed !== false && r.date >= TODAY).length;
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
+  'coppa-mondo-ciclocross-anversa-2026-casasola': ['RIDE', 'ANALYSIS'],
   'aeropace-mibro-gps-mappe-offline': ['RUN', 'ANALYSIS'],
   'maratona-roma-2027-sold-out-lista-attesa': ['RUN', 'GUIDE'],
   'volume-o-intensita-talsnes-2026': ['CROSS', 'METHOD'],

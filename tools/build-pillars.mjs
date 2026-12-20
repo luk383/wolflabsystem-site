@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'coppa-mondo-ciclocross-anversa-2026-casasola': ['RIDE', 'ANALISI'],
   'aeropace-mibro-gps-mappe-offline': ['RUN', 'ANALISI'],
   'maratona-roma-2027-sold-out-lista-attesa': ['RUN', 'GUIDA'],
   'volume-o-intensita-talsnes-2026': ['TRASVERSALE', 'METODO'],
