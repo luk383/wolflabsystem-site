@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'fitri-hybrid-racing-massa-2027': ['HYBRID', 'ANALISI'],
   'garda-trentino-2027-mtb-gravel-uci': ['RIDE', 'GUIDA'],
   'kolkata-25k-2026-geay-alemayehu': ['RUN', 'ANALISI'],
   'ciclocross-koksijde-2026-casasola': ['RIDE', 'ANALISI'],
