@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'ciclocross-hofstade-2026-brand-kuypers': ['RIDE', 'ANALISI'],
   'zwift-gravel-mountain-test-scia-23-dicembre-2026': ['RIDE', 'GUIDA'],
   'runna-su-amazfit-seduta-non-compare': ['RUN', 'GUIDA'],
   'triathlon-t2-corsa-dopo-bici': ['HYBRID', 'ANALISI'],

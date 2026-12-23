@@ -14,6 +14,7 @@ const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' }
 const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'bike' && r.listed !== false && r.date >= TODAY).length;
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
+  'ciclocross-hofstade-2026-brand-kuypers': ['RIDE', 'ANALYSIS'],
   'zwift-gravel-mountain-test-scia-23-dicembre-2026': ['RIDE', 'GUIDE'],
   'runna-su-amazfit-seduta-non-compare': ['RUN', 'GUIDE'],
   'triathlon-t2-corsa-dopo-bici': ['HYBRID', 'ANALYSIS'],
