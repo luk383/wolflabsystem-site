@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'boclassic-2026-battocletti-crippa-bolzano': ['RUN', 'ANALISI'],
   'azencross-loenhout-2026-brand-nieuwenhuis': ['RIDE', 'ANALISI'],
   'carboidrati-120-g-ora-studio-maratonete': ['RUN', 'ANALISI'],
   'ciclocross-hofstade-2026-brand-kuypers': ['RIDE', 'ANALISI'],
