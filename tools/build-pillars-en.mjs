@@ -14,6 +14,7 @@ const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' }
 const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'bike' && r.listed !== false && r.date >= TODAY).length;
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
+  'mywhoosh-festive-300-500-rainbow-100-2026': ['RIDE', 'GUIDE'],
   'triathlon-t50-2027-mondiale-amburgo-finale-doha': ['HYBRID', 'ANALYSIS'],
   'gijon-carrera-nochebuena-2026-menendez-alvarez': ['RUN', 'ANALYSIS'],
   'calendario-uci-gravel-2027-qualificazioni-chatel': ['RIDE', 'ANALYSIS'],
