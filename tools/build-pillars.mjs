@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'triathlon-t50-2027-mondiale-amburgo-finale-doha': ['HYBRID', 'ANALISI'],
   'gijon-carrera-nochebuena-2026-menendez-alvarez': ['RUN', 'ANALISI'],
   'calendario-uci-gravel-2027-qualificazioni-chatel': ['RIDE', 'ANALISI'],
   'boclassic-2026-battocletti-crippa-bolzano': ['RUN', 'ANALISI'],
