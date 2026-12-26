@@ -14,6 +14,7 @@ const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' }
 const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'bike' && r.listed !== false && r.date >= TODAY).length;
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
+  'budapest-masters-2027-calendario-nuoto-fondo': ['SWIM', 'ANALYSIS'],
   'san-silvestre-vallecana-2026-partenza-elite-femminile': ['RUN', 'ANALYSIS'],
   'ciclocross-heusden-zolder-2026-van-alphen-wyseure': ['RIDE', 'ANALYSIS'],
   'mywhoosh-festive-300-500-rainbow-100-2026': ['RIDE', 'GUIDE'],
