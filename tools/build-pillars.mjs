@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'san-silvestre-vallecana-2026-partenza-elite-femminile': ['RUN', 'ANALISI'],
   'ciclocross-heusden-zolder-2026-van-alphen-wyseure': ['RIDE', 'ANALISI'],
   'mywhoosh-festive-300-500-rainbow-100-2026': ['RIDE', 'GUIDA'],
   'triathlon-t50-2027-mondiale-amburgo-finale-doha': ['HYBRID', 'ANALISI'],
