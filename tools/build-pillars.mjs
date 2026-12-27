@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'podistica-santo-stefano-2026-bouih-guidotti': ['RUN', 'ANALISI'],
   'ciclocross-gavere-2026-casasola-van-der-poel': ['RIDE', 'ANALISI'],
   'budapest-masters-2027-calendario-nuoto-fondo': ['SWIM', 'ANALISI'],
   'san-silvestre-vallecana-2026-partenza-elite-femminile': ['RUN', 'ANALISI'],
