@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'tricolori-ciclocross-2027-cattolica-mugello-date-orari': ['RIDE', 'GUIDA'],
   'namur-2026-brand-casasola-van-aert-risultati': ['RIDE', 'GUIDA'],
   'namur-coppa-mondo-ciclocross-2026-orari-cosa-guardare': ['RIDE', 'GUIDA'],
   'podistica-santo-stefano-2026-bouih-guidotti': ['RUN', 'ANALISI'],
