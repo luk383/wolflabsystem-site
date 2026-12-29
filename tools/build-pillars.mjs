@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'besancon-coppa-mondo-ciclocross-2026-risultati-del-grosso': ['RIDE', 'ANALISI'],
   'world-athletics-veicoli-30-metri-corse-strada': ['RUN', 'ANALISI'],
   'besancon-coppa-mondo-ciclocross-2026-orari-cosa-guardare': ['RIDE', 'GUIDA'],
   'world-cup-acque-libere-2027-calendario-golfo-aranci': ['SWIM', 'GUIDA'],
