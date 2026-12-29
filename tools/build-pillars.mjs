@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'besancon-coppa-mondo-ciclocross-2026-orari-cosa-guardare': ['RIDE', 'GUIDA'],
   'world-cup-acque-libere-2027-calendario-golfo-aranci': ['SWIM', 'GUIDA'],
   'tricolori-indoor-2027-calendario-ancona-taranto-padova': ['RIDE', 'GUIDA'],
   'tricolori-ciclocross-2027-cattolica-mugello-date-orari': ['RIDE', 'GUIDA'],
