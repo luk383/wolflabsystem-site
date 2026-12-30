@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'san-silvestre-vallecana-2026-partenza-donne-elite': ['RIDE', 'ANALISI'],
   'crippa-pista-strada-maratona-bolzano-2027': ['RIDE', 'ANALISI'],
   'besancon-coppa-mondo-ciclocross-2026-risultati-del-grosso': ['RIDE', 'ANALISI'],
   'world-athletics-veicoli-30-metri-corse-strada': ['RUN', 'ANALISI'],
