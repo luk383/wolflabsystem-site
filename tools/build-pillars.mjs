@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'ostenda-2027-mondiali-ciclocross-programma-percorso': ['RIDE', 'ANALISI'],
   'san-silvestre-vallecana-2026-partenza-donne-elite': ['RIDE', 'ANALISI'],
   'crippa-pista-strada-maratona-bolzano-2027': ['RIDE', 'ANALISI'],
   'besancon-coppa-mondo-ciclocross-2026-risultati-del-grosso': ['RIDE', 'ANALISI'],
