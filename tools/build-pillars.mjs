@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'boclassic-2026-battocletti-quarto-successo-crippa-cade': ['RUN', 'ANALISI'],
   'winter-gala-ancona-2027-meeting-indoor-iapichino-60': ['RIDE', 'ANALISI'],
   'ostenda-2027-mondiali-ciclocross-programma-percorso': ['RIDE', 'ANALISI'],
   'san-silvestre-vallecana-2026-partenza-donne-elite': ['RIDE', 'ANALISI'],
