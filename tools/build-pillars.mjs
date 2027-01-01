@@ -17,6 +17,7 @@ const link = (href) => { if (!exists(href)) bad.push(href); return href; };
 
 // ---- articoli: tag disciplina + tipo (da conferma editoriale dove marcato ?)
 const TAGS = {
+  'san-silvestre-vallecana-2026-gressier-marta-garcia-tre-di-fila': ['RUN', 'ANALISI'],
   'gp-sven-nys-2027-baal-orari-van-der-poel': ['RIDE', 'GUIDA'],
   'boclassic-2026-battocletti-quarto-successo-crippa-cade': ['RUN', 'ANALISI'],
   'winter-gala-ancona-2027-meeting-indoor-iapichino-60': ['RIDE', 'ANALISI'],
