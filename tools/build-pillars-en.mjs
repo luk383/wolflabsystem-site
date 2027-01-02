@@ -14,6 +14,7 @@ const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' }
 const BIKE_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'bike' && r.listed !== false && r.date >= TODAY).length;
 const RUN_RACES = JSON.parse(fs.readFileSync(path.join(root, 'content/races.json'), 'utf8')).races.filter((r) => r.sport === 'run' && r.listed !== false && r.date >= TODAY).length; const link = (h) => { if (!exists(h)) bad.push(h); return h; };
 const TAGS = {
+  'campaccio-2027-70-edizione-programma-orari-battocletti': ['RUN', 'GUIDE'],
   'gp-sven-nys-baal-2027-van-der-poel-brand-centesima': ['RIDE', 'ANALYSIS'],
   'zonhoven-2027-coppa-mondo-ciclocross-kuil-orari': ['RIDE', 'GUIDE'],
   'san-silvestre-vallecana-2026-gressier-marta-garcia-tre-di-fila': ['RUN', 'ANALYSIS'],
